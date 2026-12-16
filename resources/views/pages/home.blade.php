@@ -237,6 +237,14 @@
     </div>
 </div>
 
+{{-- ── OPES HEALTH NETWORK SIGN-UP ──────────────────────────────── --}}
+<section class="section" aria-labelledby="health-network-title" style="text-align:center">
+    <div class="section-label" style="justify-content:center"><i data-lucide="network" style="width:12px;height:12px"></i> OPES Health Network</div>
+    <h2 class="section-title" id="health-network-title">{{ $isFr ? 'Inscrivez votre établissement au réseau' : 'Join your facility to our health network' }}</h2>
+    <p class="section-sub" style="margin-left:auto;margin-right:auto">{{ $isFr ? 'Hôpitaux, pharmacies et autres établissements de santé peuvent s\'inscrire sur opeshealthnetwork.com.' : 'Hospitals, pharmacies and other health institutions can sign up at opeshealthnetwork.com.' }}</p>
+    <a class="btn-primary" href="https://opeshealthnetwork.com/{{ $locale }}/facilities" target="_blank" rel="noopener">{{ $isFr ? 'Rejoindre le réseau' : 'Sign up your institution' }}</a>
+</section>
+
 {{-- ── CATEGORY TABS ───────────────────────────────────────────── --}}
 <div class="category-strip">
     <div class="cat-inner">

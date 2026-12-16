@@ -25,6 +25,9 @@ $current = $locale;
             <a href="{{ url($locale.'/health-os') }}" class="footer-highlight">
                 <i data-lucide="layers" style="width:12px;height:12px"></i>OPES Health OS →
             </a>
+            <a href="https://opeshealthnetwork.com/{{ $locale }}/facilities" target="_blank" rel="noopener">
+                <i data-lucide="network" style="width:12px;height:12px"></i>OPES Health Network
+            </a>
             <a href="{{ url($locale.'/products/opescare') }}">
                 <i data-lucide="fingerprint" style="width:12px;height:12px"></i>OPESCare Health Network
             </a>
