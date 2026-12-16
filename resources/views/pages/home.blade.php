@@ -249,12 +249,12 @@
 <section class="section" aria-labelledby="national-platforms-title">
     <div class="section-label"><i data-lucide="globe-2" style="width:12px;height:12px"></i> {{ $isFr ? 'Systèmes à l\'échelle nationale' : 'National-scale systems' }}</div>
     <h2 class="section-title" id="national-platforms-title">{{ $isFr ? 'Des plateformes que les pays peuvent déployer eux-mêmes' : 'Platforms countries can deploy on their own' }}</h2>
-    <p class="section-sub">{{ $isFr ? 'Medicuria, Medicatra et MediSentra sont disponibles pour un déploiement par les pays.' : 'Medicuria, Medicatra and MediSentra are available for countries to deploy themselves.' }}</p>
+    <p class="section-sub">{{ $isFr ? 'Medicuria, Medicatra et Medicentria sont disponibles pour un déploiement par les pays.' : 'Medicuria, Medicatra and Medicentria are available for countries to deploy themselves.' }}</p>
     <div class="featured-grid">
         @foreach([
             ['Medicuria', 'stethoscope', $isFr ? 'Dossier médical électronique et système hospitalier.' : 'Electronic medical records and hospital information system.', 'https://medicuria.com/demo/', $isFr ? 'Essayer la démo' : 'Try the demo'],
             ['Medicatra', 'pill', $isFr ? 'Traçabilité des médicaments, du fabricant au patient.' : 'Drug traceability from manufacturer to patient.', 'https://medicatra.com/', $isFr ? 'S\'inscrire' : 'Sign up'],
-            ['MediSentra', 'activity', $isFr ? 'Surveillance sanitaire nationale : suivi de toutes les maladies pour le gouvernement.' : 'National health surveillance: tracks every disease for government.', url($locale.'/contact'), $isFr ? 'Nous contacter' : 'Talk to us'],
+            ['Medicentria', 'activity', $isFr ? 'Surveillance sanitaire nationale : suivi de toutes les maladies pour le gouvernement.' : 'National health surveillance: tracks every disease for government.', url($locale.'/contact'), $isFr ? 'Nous contacter' : 'Talk to us'],
         ] as [$name, $icon, $summary, $href, $cta])
         <a href="{{ $href }}" class="featured-card">
             <div class="featured-icon"><i data-lucide="{{ $icon }}" style="width:22px;height:22px"></i></div>
