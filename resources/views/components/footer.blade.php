@@ -28,6 +28,12 @@ $current = $locale;
             <a href="https://opeshealthnetwork.com/{{ $locale }}/facilities" target="_blank" rel="noopener">
                 <i data-lucide="network" style="width:12px;height:12px"></i>OPES Health Network
             </a>
+            <a href="https://medicuria.com/demo/">
+                <i data-lucide="stethoscope" style="width:12px;height:12px"></i>Medicuria EMR · {{ $isFr ? 'Démo' : 'Demo' }}
+            </a>
+            <a href="https://medicatra.com/">
+                <i data-lucide="pill" style="width:12px;height:12px"></i>Medicatra
+            </a>
             <a href="{{ url($locale.'/products/opescare') }}">
                 <i data-lucide="fingerprint" style="width:12px;height:12px"></i>OPESCare Health Network
             </a>
