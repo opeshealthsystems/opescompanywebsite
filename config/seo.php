@@ -41,5 +41,6 @@ return [
         'markets' => ['Initial CEMAC country guides and health projects across Africa and internationally', 'Guides pays CEMAC initiaux et projets de santé en Afrique et à l’international'],
         'practitioners' => ['Healthcare practitioner directory', 'Annuaire des professionnels de santé'],
         'courses' => ['OPES training course catalogue', 'Catalogue des formations OPES'],
+        'internship' => ['Digital Health and Medical Informatics internship for doctors and nurses', 'Stage en santé numérique et informatique médicale pour médecins et infirmiers'],
     ],
 ];

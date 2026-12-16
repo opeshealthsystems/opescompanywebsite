@@ -133,6 +133,9 @@ $current = $locale;
             <a href="{{ url($locale.'/become-a-partner') }}">
                 <i data-lucide="user-plus" style="width:12px;height:12px"></i>{{ $isFr ? 'Devenir partenaire' : 'Become a Partner' }}
             </a>
+            <a href="{{ url($locale.'/internship') }}">
+                <i data-lucide="graduation-cap" style="width:12px;height:12px"></i>{{ $isFr ? 'Stages' : 'Internship' }}
+            </a>
             <a href="{{ url($locale.'/join-testers') }}">
                 <i data-lucide="flask-conical" style="width:12px;height:12px"></i>{{ $isFr ? 'Rejoindre les testeurs' : 'Join Beta Testers' }}
             </a>

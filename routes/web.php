@@ -137,6 +137,8 @@ Route::prefix('{locale}')
         Route::post('/book-demo',           [\App\Http\Controllers\DemoRequestController::class, 'submit'])->name('book-demo.submit');
         Route::get('/emr-onboarding',       [\App\Http\Controllers\EmrOnboardingController::class, 'show'])->name('emr-onboarding');
         Route::post('/emr-onboarding',      [\App\Http\Controllers\EmrOnboardingController::class, 'submit'])->name('emr-onboarding.submit');
+        Route::get('/internship',           [\App\Http\Controllers\InternshipController::class, 'show'])->name('internship');
+        Route::post('/internship',          [\App\Http\Controllers\InternshipController::class, 'submit'])->middleware('throttle:5,1')->name('internship.submit');
         Route::get('/become-a-partner',     [\App\Http\Controllers\PartnerApplicationController::class, 'show'])->name('become-a-partner');
         Route::post('/become-a-partner',    [\App\Http\Controllers\PartnerApplicationController::class, 'submit'])->name('become-a-partner.submit');
         Route::get('/join-testers',         [\App\Http\Controllers\TesterApplicationController::class, 'show'])->name('join-testers');
